@@ -1,0 +1,13 @@
+# Build output
+/bin/
+
+# IDE / ferramentas locais
+/.claude/
+/.settings/
+
+# Imagens/arquivos temporários
+Pasted image.png
+
+# SO
+.DS_Store
+Thumbs.db
